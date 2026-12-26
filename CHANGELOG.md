@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Logo in the README and updated repository links
+
 ## 1.0.0
 
 First release.
@@ -10,6 +14,10 @@ First release.
 - Optional entity ID prefix, to take over the entities of the Torque integration
 
 ---
+
+## 1.0.1 (italiano)
+
+- Logo nel README e link al repository aggiornati
 
 ## 1.0.0 (italiano)
 

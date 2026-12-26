@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/stefanodr/ha-omoda-obd/main/custom_components/omoda_obd/brand/icon@2x.png" alt="Omoda OBD" width="128">
+
 # Omoda OBD per Home Assistant
 
 [English](README.md)
