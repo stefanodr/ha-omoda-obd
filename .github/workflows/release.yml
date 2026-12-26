@@ -1,0 +1,17 @@
+name: Release
+# Publishes v<manifest version> with RELEASE_NOTES.md, once per version.
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(jq -r .version custom_components/omoda_obd/manifest.json)
+          gh release view "v$v" >/dev/null 2>&1 || gh release create "v$v" --target "$GITHUB_SHA" --title "$v" --notes-file RELEASE_NOTES.md
