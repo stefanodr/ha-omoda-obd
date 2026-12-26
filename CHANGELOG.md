@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- New logo: OBD2 adapter
+
 ## 1.0.1
 
 - Logo in the README and updated repository links
@@ -14,6 +18,10 @@ First release.
 - Optional entity ID prefix, to take over the entities of the Torque integration
 
 ---
+
+## 1.0.2 (italiano)
+
+- Nuovo logo: adattatore OBD2
 
 ## 1.0.1 (italiano)
 

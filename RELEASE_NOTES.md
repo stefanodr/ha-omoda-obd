@@ -1,5 +1,5 @@
-- Logo in the README and updated repository links
+- New logo: OBD2 adapter
 
 ---
 
-- Logo nel README e link al repository aggiornati
+- Nuovo logo: adattatore OBD2
