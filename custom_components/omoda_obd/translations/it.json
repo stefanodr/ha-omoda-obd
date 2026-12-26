@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Omoda OBD",
+        "data": {
+          "name": "Nome del veicolo",
+          "prefix": "Prefisso delle entità (facoltativo)"
+        },
+        "data_description": {
+          "prefix": "Vuoto per usare il nome. Scrivi torque_vehicle per riprendere gli ID delle entità dell'integrazione Torque."
+        }
+      },
+      "address": {
+        "title": "Indirizzo per l'app",
+        "description": "Copia questo indirizzo segreto nell'app Omoda OBD, poi conferma:\n\n`{address}`\n\nNon condividerlo: chi lo conosce può inviare dati a Home Assistant."
+      },
+      "reconfigure": {
+        "title": "Indirizzo per l'app",
+        "description": "`{address}`"
+      }
+    },
+    "error": {
+      "empty_name": "Inserisci un nome."
+    },
+    "abort": {
+      "already_configured": "Questo prefisso è già in uso.",
+      "reconfigure_successful": "Nessuna modifica."
+    }
+  }
+}

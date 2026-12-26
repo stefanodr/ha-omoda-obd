@@ -1,0 +1,13 @@
+{
+  "domain": "omoda_obd",
+  "name": "Omoda OBD",
+  "codeowners": ["@stefanodr"],
+  "config_flow": true,
+  "dependencies": ["webhook"],
+  "documentation": "https://github.com/stefanodr/-ha-omoda-obd",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/stefanodr/-ha-omoda-obd/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

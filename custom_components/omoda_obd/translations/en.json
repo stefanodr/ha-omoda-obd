@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Omoda OBD",
+        "data": {
+          "name": "Vehicle name",
+          "prefix": "Entity ID prefix (optional)"
+        },
+        "data_description": {
+          "prefix": "Leave empty to use the name. Use torque_vehicle to take over the entity IDs of the Torque integration."
+        }
+      },
+      "address": {
+        "title": "Address for the app",
+        "description": "Copy this secret address into the Omoda OBD app, then submit:\n\n`{address}`\n\nDo not share it: anyone who has it can send data to Home Assistant."
+      },
+      "reconfigure": {
+        "title": "Address for the app",
+        "description": "`{address}`"
+      }
+    },
+    "error": {
+      "empty_name": "Enter a name."
+    },
+    "abort": {
+      "already_configured": "This prefix is already in use.",
+      "reconfigure_successful": "Nothing was changed."
+    }
+  }
+}
