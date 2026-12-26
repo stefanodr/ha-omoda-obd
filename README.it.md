@@ -17,7 +17,7 @@ Richiede Home Assistant 2026.3 o successivo.
 **Come repository personalizzato** (fino ad allora):
 
 1. HACS → ⋮ → *Repository personalizzati*
-2. Repository: `https://github.com/stefanodr/-ha-omoda-obd`, tipo: *Integrazione*
+2. Repository: `https://github.com/stefanodr/ha-omoda-obd`, tipo: *Integrazione*
 3. Cerca **Omoda OBD**, scaricala e riavvia Home Assistant.
 
 ## Configurazione
