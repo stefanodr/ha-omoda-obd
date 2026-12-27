@@ -1,5 +1,5 @@
-- New logo: OBD2 adapter
+- Added GPS Latitude and GPS Longitude sensors, as in the Torque integration
 
 ---
 
-- Nuovo logo: adattatore OBD2
+- Aggiunti i sensori GPS Latitude e GPS Longitude, come nell'integrazione Torque

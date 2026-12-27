@@ -42,6 +42,8 @@ async def test_values_create_entities(hass: HomeAssistant, hass_client_no_auth) 
     assert pressure.attributes["unit_of_measurement"] == "kPa"
     tracker = hass.states.get("device_tracker.torque_vehicle")
     assert tracker.attributes["latitude"] == 43.8812345
+    assert hass.states.get("sensor.torque_vehicle_gps_latitude").state == "43.8812345"
+    assert hass.states.get("sensor.torque_vehicle_gps_longitude").state == "10.3"
 
     assert await hass.config_entries.async_reload(entry.entry_id)
     await hass.async_block_till_done()

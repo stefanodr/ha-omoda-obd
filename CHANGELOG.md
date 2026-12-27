@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Added GPS Latitude and GPS Longitude sensors, as in the Torque integration
+
 ## 1.0.2
 
 - New logo: OBD2 adapter
@@ -18,6 +22,10 @@ First release.
 - Optional entity ID prefix, to take over the entities of the Torque integration
 
 ---
+
+## 1.0.3 (italiano)
+
+- Aggiunti i sensori GPS Latitude e GPS Longitude, come nell'integrazione Torque
 
 ## 1.0.2 (italiano)
 

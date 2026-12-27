@@ -52,6 +52,8 @@ SENSORS: dict[str, Definition] = {
     "49": Definition("Accelerator PedalPosition D", "%", None, 1),
     "5e": Definition("Fuel Rate (direct from ECU)", "L/m", None, 3),
     "ff1001": Definition("Speed (GPS)", "km/h", SensorDeviceClass.SPEED, 0),
+    "ff1006": Definition("GPS Latitude", "°", None, 6),
+    "ff1005": Definition("GPS Longitude", "°", None, 6),
     "ff1010": Definition("GPS Altitude", "m", SensorDeviceClass.DISTANCE, 0),
     "ff1202": Definition("Turbo Boost & Vacuum Gauge", "psi", SensorDeviceClass.PRESSURE, 2),
     "ff1204": Definition("Trip Distance", "km", SensorDeviceClass.DISTANCE, 1),
